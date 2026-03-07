@@ -1,0 +1,6 @@
+{
+    "templates": {
+        "portrait": "professional portrait of {subject}, {style} style, high quality, detailed",
+        "landscape": "beautiful {location} landscape, {time_of_day}, {weather}, 8k quality"
+    }
+}
